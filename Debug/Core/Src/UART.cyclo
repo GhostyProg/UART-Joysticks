@@ -1,0 +1,13 @@
+../Core/Src/UART.c:16:6:InitStartByteUART	1
+../Core/Src/UART.c:23:6:TransmitError	2
+../Core/Src/UART.c:36:10:CalcCRC	4
+../Core/Src/UART.c:51:6:CheckStartBytes	3
+../Core/Src/UART.c:67:9:CheckPayloadlen	3
+../Core/Src/UART.c:78:18:SendData	4
+../Core/Src/UART.c:119:14:ReceiveData	4
+../Core/Src/UART.c:146:6:HAL_UART_TxCpltCallback	1
+../Core/Src/UART.c:152:6:HAL_UART_RxCpltCallback	1
+../Core/Src/UART.c:158:6:HAL_UART_ErrorCallback	2
+../Core/Src/UART.c:166:18:WaitSync	5
+../Core/Src/UART.c:184:25:WaitCommandState	6
+../Core/Src/UART.c:204:18:ProcessState	6
